@@ -1,0 +1,14 @@
+{
+  "access_provider_type": "postmark",
+  "binary": "postmark.exe",
+  "capability": "notify",
+  "description": "Send email through the Postmark API.",
+  "display_name_key": "plugin.postmark.name",
+  "icon": "icon.png",
+  "protocol_version": 4,
+  "provider_type": "postmark",
+  "usages": [
+    "notification"
+  ],
+  "version": "0.1.0"
+}

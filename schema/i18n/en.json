@@ -1,0 +1,7 @@
+{
+  "plugin.postmark.name": "Postmark",
+  "plugin.postmark.description": "Send email through the Postmark API.",
+  "plugin.postmark.access.token": "Application token",
+  "plugin.postmark.access.from": "Sender address",
+  "plugin.postmark.access.to": "Recipient address"
+}

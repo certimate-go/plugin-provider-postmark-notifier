@@ -1,0 +1,8 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "postmark",
+  "category": "notify",
+  "schema": {
+    "columns": []
+  }
+}
