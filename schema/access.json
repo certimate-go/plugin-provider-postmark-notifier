@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "postmark",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "token",
+        "valueType": "secret",
+        "labelKey": "plugin.postmark.access.token",
+        "required": true,
+        "secret": true
+      },
+      {
+        "name": "from",
+        "valueType": "text",
+        "labelKey": "plugin.postmark.access.from",
+        "required": true
+      },
+      {
+        "name": "to",
+        "valueType": "text",
+        "labelKey": "plugin.postmark.access.to",
+        "required": true
+      }
+    ]
+  }
+}
